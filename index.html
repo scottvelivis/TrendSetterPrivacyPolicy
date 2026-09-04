@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>TrendSetter</title>
+  <meta name="description" content="TrendSetter — privacy policy and app information." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1a1a1a;
+      --muted: #5c5c5c;
+      --accent: #2f6feb;
+      --border: #e3e3e3;
+      --card: #fafafa;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121316;
+        --fg: #ececec;
+        --muted: #a0a0a8;
+        --accent: #7ba7ff;
+        --border: #2a2b30;
+        --card: #1a1b1f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 64px 24px 96px;
+    }
+    h1 {
+      font-size: 2.25rem;
+      line-height: 1.2;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
+    }
+    .lede {
+      color: var(--muted);
+      font-size: 1.0625rem;
+      margin: 0 0 40px;
+    }
+    .card {
+      border: 1px solid var(--border);
+      background: var(--card);
+      border-radius: 12px;
+      padding: 20px 24px;
+    }
+    .card h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin: 0 0 12px;
+    }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.875rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Hello, world 👋</h1>
+    <p class="lede">
+      This is the TrendSetter site, served by GitHub Pages. It will host the
+      app's privacy policy.
+    </p>
+
+    <div class="card">
+      <h2>Next up</h2>
+      <ul>
+        <li>Add <code>privacy.html</code> with the real policy text</li>
+        <li>Link it from the App Store / Play Store listing</li>
+        <li>Optional: point a custom domain at this site</li>
+      </ul>
+    </div>
+
+    <footer>
+      Source on <a href="https://github.com/scottvelivis/TrendSetterPrivacyPolicy">GitHub</a>.
+    </footer>
+  </main>
+</body>
+</html>
