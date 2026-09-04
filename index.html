@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>TrendSetter</title>
-  <meta name="description" content="TrendSetter — privacy policy and app information." />
+  <title>TrendSetter — Privacy Policy</title>
+  <meta name="description" content="Privacy policy for the TrendSetter iOS app. Health data is read only, stays on your device, and is never transmitted, sold, or used for advertising." />
   <style>
     :root {
       color-scheme: light dark;
@@ -30,41 +30,52 @@
       margin: 0;
       background: var(--bg);
       color: var(--fg);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       -webkit-font-smoothing: antialiased;
     }
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 64px 24px 96px;
+    main { max-width: 720px; margin: 0 auto; padding: 56px 24px 96px; }
+    h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .updated { color: var(--muted); font-size: 0.9375rem; margin: 0 0 32px; }
+    h2 {
+      font-size: 1.1875rem;
+      margin: 40px 0 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      letter-spacing: -0.01em;
     }
-    h1 {
-      font-size: 2.25rem;
-      line-height: 1.2;
-      margin: 0 0 12px;
-      letter-spacing: -0.02em;
-    }
-    .lede {
-      color: var(--muted);
-      font-size: 1.0625rem;
-      margin: 0 0 40px;
-    }
-    .card {
+    h2:first-of-type { border-top: none; padding-top: 0; }
+    p { margin: 0 0 16px; }
+    ul { margin: 0 0 16px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    a { color: var(--accent); }
+    .summary {
       border: 1px solid var(--border);
       background: var(--card);
       border-radius: 12px;
-      padding: 20px 24px;
+      padding: 20px 24px 4px;
+      margin-bottom: 8px;
     }
-    .card h2 {
-      font-size: 1rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+    .summary h2 {
+      border-top: none;
+      padding-top: 0;
       margin: 0 0 12px;
+      font-size: 0.8125rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
     }
-    ul { margin: 0; padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    a { color: var(--accent); }
+    .todo {
+      display: inline-block;
+      border: 1px dashed #c25708;
+      color: #c25708;
+      border-radius: 8px;
+      padding: 10px 14px;
+      font-weight: 600;
+      font-size: 0.9375rem;
+    }
+    @media (prefers-color-scheme: dark) {
+      .todo { border-color: #f0a868; color: #f0a868; }
+    }
     footer {
       margin-top: 48px;
       padding-top: 24px;
@@ -76,23 +87,125 @@
 </head>
 <body>
   <main>
-    <h1>Hello, world 👋</h1>
-    <p class="lede">
-      This is the TrendSetter site, served by GitHub Pages. It will host the
-      app's privacy policy.
-    </p>
+    <h1>Privacy Policy</h1>
+    <p class="updated">TrendSetter for iOS · Last updated 4 September 2026</p>
 
-    <div class="card">
-      <h2>Next up</h2>
+    <div class="summary">
+      <h2>The short version</h2>
       <ul>
-        <li>Add <code>privacy.html</code> with the real policy text</li>
-        <li>Link it from the App Store / Play Store listing</li>
-        <li>Optional: point a custom domain at this site</li>
+        <li>TrendSetter reads your running workouts from Apple Health. It never writes to Health.</li>
+        <li>Your data stays on your iPhone. There is no TrendSetter account, server, or login.</li>
+        <li>No analytics, no tracking, no advertising, no third-party SDKs.</li>
+        <li>Your health data is never sold, shared, or used for advertising or data mining.</li>
       </ul>
     </div>
 
+    <h2>Who this covers</h2>
+    <p>
+      This policy describes how the TrendSetter iOS app ("TrendSetter", "the app")
+      handles your information. TrendSetter is an independent app developed by
+      Scott Velivis.
+    </p>
+
+    <h2>What TrendSetter reads from Apple Health</h2>
+    <p>
+      With your permission, TrendSetter reads the following from HealthKit. Access
+      is <strong>read-only</strong> — the app requests no permission to write to
+      Health and cannot add, change, or delete anything there.
+    </p>
+    <ul>
+      <li><strong>Running workouts</strong> — including date, start and end time, duration, distance, and average pace.</li>
+      <li><strong>Workout routes</strong> — the GPS coordinates recorded during a run, so the app can draw the route on a map and calculate splits.</li>
+      <li><strong>Activity summaries</strong> — your daily activity totals.</li>
+    </ul>
+    <p>
+      The app reads this data to do the one thing it exists for: show you your
+      running history and how your performance trends over time. It is not used
+      for any other purpose.
+    </p>
+
+    <h2>Where your data is stored</h2>
+    <p>
+      Everything TrendSetter reads is stored in a database on your device, inside
+      the app's own private storage. It is not uploaded anywhere. TrendSetter has
+      no server, and the app's code makes no network requests to transmit your
+      information.
+    </p>
+    <p>
+      Tags and labels you create inside the app are also stored only on your
+      device.
+    </p>
+    <p>
+      If you have iCloud Backup enabled on your iPhone, your device backup may
+      include TrendSetter's local database along with your other app data. Those
+      backups are made and encrypted by Apple under
+      <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>,
+      and you control them in your iOS settings. TrendSetter does not have its
+      own iCloud sync.
+    </p>
+
+    <h2>Maps</h2>
+    <p>
+      When TrendSetter draws a run's route, it uses Apple's MapKit to render the
+      map. MapKit requests map imagery from Apple for the geographic area being
+      displayed, which means Apple receives the information needed to serve those
+      map tiles. This is handled by Apple's framework under Apple's Privacy
+      Policy. Your workouts, routes, and health data are not sent to Apple by
+      TrendSetter as part of this.
+    </p>
+
+    <h2>What TrendSetter does not do</h2>
+    <ul>
+      <li>It does not use your health data for advertising or marketing.</li>
+      <li>It does not use your health data for data mining, or disclose it to any third party for advertising, marketing, or data mining purposes.</li>
+      <li>It does not sell, rent, or trade your information.</li>
+      <li>It does not contain analytics, crash reporting, tracking, or advertising software.</li>
+      <li>It does not include any third-party SDKs or libraries that receive your data.</li>
+      <li>It does not require an account, a login, an email address, or any personal details to work.</li>
+      <li>It does not collect your name, contacts, photos, device identifiers, or usage statistics.</li>
+    </ul>
+
+    <h2>Your choices and controls</h2>
+    <ul>
+      <li>
+        <strong>Grant or revoke Health access</strong> at any time in the iOS
+        Settings app, under Health → Data Access &amp; Devices → TrendSetter, or
+        in the Health app under Sharing → Apps. Revoking access stops the app
+        from reading anything further.
+      </li>
+      <li>
+        <strong>Delete your data</strong> by deleting the app. Removing
+        TrendSetter deletes its local database and everything in it. Because the
+        app only ever reads from Health, deleting TrendSetter does not affect the
+        workouts stored in Apple Health itself.
+      </li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      TrendSetter is not directed at children under 13 and does not knowingly
+      collect information from them. Since the app collects nothing and sends
+      nothing off the device, there is no such information for us to hold or
+      delete.
+    </p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      If this policy changes, the updated version will be posted on this page
+      with a new "last updated" date. Material changes to how the app handles
+      health data will be reflected here before the behaviour ships.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or about privacy in TrendSetter:</p>
+    <!-- TODO: replace with the real support address before App Store submission.
+         See TrendSetter issue #41. Swap this <p class="todo"> block for:
+         <p><a href="mailto:you@example.com">you@example.com</a></p> -->
+    <p class="todo">TODO — add support email before submitting to the App Store</p>
+
     <footer>
-      Source on <a href="https://github.com/scottvelivis/TrendSetterPrivacyPolicy">GitHub</a>.
+      TrendSetter ·
+      <a href="https://github.com/scottvelivis/TrendSetterPrivacyPolicy">Source</a>
     </footer>
   </main>
 </body>

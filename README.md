@@ -12,7 +12,7 @@ CSS, deployed by a GitHub Actions workflow on every push to `main`.
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Landing page. Self-contained: styles are inline in a `<style>` block. |
+| `index.html` | **The privacy policy.** Self-contained: styles are inline in a `<style>` block. |
 | `.nojekyll` | Tells Pages to serve files verbatim instead of running them through Jekyll. |
 | `.github/workflows/pages.yml` | Uploads the repo root and deploys it to Pages. |
 | `.gitignore` | `.DS_Store` |
@@ -100,19 +100,32 @@ The live site updates within roughly a minute of the push. If you don't see the
 change, hard-reload (`Cmd+Shift+R`) — Pages sets a 10-minute browser cache on
 HTML.
 
-### Adding the privacy policy page
+### The privacy policy
 
-Two workable options:
+The policy **is** `index.html`, so the URL to file in App Store Connect is the
+bare site URL:
 
-- **Replace `index.html`** with the policy. The store link is then the bare
-  site URL. Simplest, and appropriate since the policy is the only content.
-- **Add `privacy.html`** alongside the landing page. The link becomes
-  `.../TrendSetterPrivacyPolicy/privacy.html`, and `index.html` stays a
-  landing page.
+```
+https://scottvelivis.github.io/TrendSetterPrivacyPolicy/
+```
 
-Whichever you pick, the URL you submit to the App Store or Play Console must
-stay stable afterward — both stores re-check it, and a 404 can hold up a
-review.
+Keep that URL stable once submitted — the stores re-check it, and a 404 can
+hold up a review.
+
+The policy's factual claims were checked against the app source, not written
+from memory. If any of these change in TrendSetter, the policy has to change
+with them:
+
+| If the app... | Then update |
+| --- | --- |
+| requests HealthKit **write** access (`toShare:` stops being empty) | "read-only" claims throughout |
+| reads new HealthKit types | the enumerated list under "What TrendSetter reads" |
+| adds analytics, crash reporting, or any third-party SDK | "What TrendSetter does not do" |
+| makes network requests, or adds a server or account | "Where your data is stored" |
+| adds iCloud/CloudKit sync | "Where your data is stored" |
+| adds export or share | a new section on data leaving the device |
+
+Bump the "Last updated" date whenever the text changes materially.
 
 ---
 
