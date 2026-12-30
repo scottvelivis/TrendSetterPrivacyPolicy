@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TrendSetter — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for the TrendSetter iOS app. Health data is read only, stays on your device, and is never transmitted, sold, or used for advertising." />
+  <meta name="description" content="Privacy policy for the TrendSetter iOS app. Health data is read only, kept on your iPhone, never sent to us, never sold, and never used for advertising." />
   <style>
     :root {
       color-scheme: light dark;
@@ -88,15 +88,16 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="updated">TrendSetter for iOS · Last updated 4 September 2026</p>
+    <p class="updated">TrendSetter for iOS · Last updated 30 December 2026</p>
 
     <div class="summary">
       <h2>The short version</h2>
       <ul>
-        <li>TrendSetter reads your running workouts from Apple Health. It never writes to Health.</li>
-        <li>Your data stays on your iPhone. There is no TrendSetter account, server, or login.</li>
+        <li>TrendSetter reads your runs from Apple Health, with details such as heart rate and routes. It never writes to Health.</li>
+        <li>Your data is kept on your iPhone and is never sent to us. There is no TrendSetter account, server, or login.</li>
+        <li>It can leave your iPhone in your own device backups, or when you choose to share something. To draw the map of a run, the app asks Apple for a map of that area.</li>
         <li>No analytics, no tracking, no advertising, no third-party SDKs.</li>
-        <li>Your health data is never sold, shared, or used for advertising or data mining.</li>
+        <li>We never sell your health data, and never use it for advertising or data mining.</li>
       </ul>
     </div>
 
@@ -109,39 +110,85 @@
 
     <h2>What TrendSetter reads from Apple Health</h2>
     <p>
-      With your permission, TrendSetter reads the following from HealthKit. Access
+      TrendSetter asks your permission to read the following from HealthKit. Access
       is <strong>read-only</strong> — the app requests no permission to write to
       Health and cannot add, change, or delete anything there.
     </p>
     <ul>
-      <li><strong>Running workouts</strong> — including date, start and end time, duration, distance, and average pace.</li>
-      <li><strong>Workout routes</strong> — the GPS coordinates recorded during a run, so the app can draw the route on a map and calculate splits.</li>
-      <li><strong>Activity summaries</strong> — your daily activity totals.</li>
+      <li><strong>Running workouts</strong>: date, start and end time, duration, distance, elevation gain, whether the run was indoors, the name of the app or device that recorded it, any pauses, and the interval workout you followed, if there was one.</li>
+      <li><strong>Workout routes</strong>: the GPS points recorded during a run, so the app can draw the route on a map.</li>
+      <li><strong>Heart rate</strong>: your heart rate during runs, and the heart rate zones set up in Health.</li>
+      <li><strong>Running measurements</strong>: distance, speed, steps, stride length, power, vertical oscillation, and ground contact time.</li>
+      <li><strong>Active energy</strong>: the calories burned during a run.</li>
     </ul>
     <p>
       The app reads this data to do the one thing it exists for: show you your
-      running history and how your performance trends over time. It is not used
-      for any other purpose.
+      running history and how your performance trends over time. That includes
+      estimating your maximum heart rate and race pace, sorting runs by effort,
+      finding your best times, and tracking your goals. It is not used for any
+      other purpose.
+    </p>
+    <p>
+      TrendSetter also checks Health for new runs while the app is closed. For new
+      users this is on from the start. You can turn it off in TrendSetter's
+      Settings, under Auto-Import New Workouts. To check that access is working,
+      the app may look for a single workout or heart rate reading of any kind. It
+      does not keep it.
     </p>
 
     <h2>Where your data is stored</h2>
     <p>
-      Everything TrendSetter reads is stored in a database on your device, inside
-      the app's own private storage. It is not uploaded anywhere. TrendSetter has
-      no server, and the app's code makes no network requests to transmit your
-      information.
+      TrendSetter keeps your runs, and the figures it works out from them, in a
+      database on your iPhone, inside the app's own private storage. Routes are
+      not kept there: the app reads them from Health when it needs them.
+      TrendSetter has no server, and the app never uploads your runs.
     </p>
     <p>
-      Tags and labels you create inside the app are also stored only on your
-      device.
+      Your goals, your changes to a run's category, your answers about races, and
+      your settings are also kept on your iPhone. The app keeps a small backup
+      file of its own there too, in case its database is damaged. It holds your
+      goals, category changes, race answers, pace and heart rate limits, and the
+      list of runs you deleted.
     </p>
     <p>
-      If you have iCloud Backup enabled on your iPhone, your device backup may
-      include TrendSetter's local database along with your other app data. Those
-      backups are made and encrypted by Apple under
+      If you back up your iPhone, to iCloud or to a computer, the backup may
+      include TrendSetter's data along with your other apps. iCloud backups are
+      handled by Apple under
       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>,
-      and you control them in your iOS settings. TrendSetter does not have its
-      own iCloud sync.
+      and you control them in your iPhone's settings. TrendSetter does not have
+      its own iCloud sync.
+    </p>
+
+    <h2>When you share something</h2>
+    <p>
+      TrendSetter sends none of your data to anyone by itself. You can send
+      something in two ways:
+    </p>
+    <ul>
+      <li>
+        <strong>Share pictures.</strong> You can make a picture of a run, a
+        record, a goal, your stats, or a comparison. A picture of a run can show
+        its date and start time, distance, how long it took, pace, splits, heart
+        rate, and other figures. It can also show a map of your route, which may
+        show where you live. You choose where each picture goes. After that, it
+        is in the hands of the app or person you sent it to.
+      </li>
+      <li>
+        <strong>Send Feedback.</strong> This opens an email for you to check and
+        send. It holds your message, the kind of feedback you picked, the app
+        version, your iOS version, and the type of device. It includes no health
+        data unless you write some or attach a screenshot that shows it. If you
+        send it, we receive your email address too. We use the email only to
+        answer you and improve the app, and we delete it if you ask.
+      </li>
+    </ul>
+
+    <h2>Notifications</h2>
+    <p>
+      If you turn notifications on, your iPhone creates them itself. They are
+      not sent through a server. Goal reminders show your progress, so they may
+      be visible on your Lock Screen. Alerts about new runs show only how many
+      there are. You can turn either off in TrendSetter's Settings.
     </p>
 
     <h2>Maps</h2>
@@ -150,8 +197,8 @@
       map. MapKit requests map imagery from Apple for the geographic area being
       displayed, which means Apple receives the information needed to serve those
       map tiles. This is handled by Apple's framework under Apple's Privacy
-      Policy. Your workouts, routes, and health data are not sent to Apple by
-      TrendSetter as part of this.
+      Policy. So Apple can tell roughly where the run was. TrendSetter does not
+      send Apple the route itself, or your workouts or heart rate.
     </p>
 
     <h2>What TrendSetter does not do</h2>
@@ -160,33 +207,51 @@
       <li>It does not use your health data for data mining, or disclose it to any third party for advertising, marketing, or data mining purposes.</li>
       <li>It does not sell, rent, or trade your information.</li>
       <li>It does not contain analytics, crash reporting, tracking, or advertising software.</li>
-      <li>It does not include any third-party SDKs or libraries that receive your data.</li>
+      <li>It does not include any third-party SDKs or libraries.</li>
       <li>It does not require an account, a login, an email address, or any personal details to work.</li>
       <li>It does not collect your name, contacts, photos, device identifiers, or usage statistics.</li>
     </ul>
+
+    <p>
+      Separately, Apple gives developers crash reports and usage totals from
+      people who have chosen to share them. They do not identify you or include
+      your health data. You can turn this off in the iOS Settings app, under
+      Privacy &amp; Security → Analytics &amp; Improvements → Share With App
+      Developers.
+    </p>
 
     <h2>Your choices and controls</h2>
     <ul>
       <li>
         <strong>Grant or revoke Health access</strong> at any time in the iOS
-        Settings app, under Health → Data Access &amp; Devices → TrendSetter, or
-        in the Health app under Sharing → Apps. Revoking access stops the app
-        from reading anything further.
+        Settings app, under Privacy &amp; Security → Health → TrendSetter.
+        Revoking access stops the app from reading anything further. Runs it has
+        already imported stay in the app until you delete them.
       </li>
       <li>
-        <strong>Delete your data</strong> by deleting the app. Removing
-        TrendSetter deletes its local database and everything in it. Because the
-        app only ever reads from Health, deleting TrendSetter does not affect the
-        workouts stored in Apple Health itself.
+        <strong>Delete a run</strong> in the app at any time. TrendSetter then
+        keeps only a short note of it: its ID, its sport, its start time, what
+        recorded it, and when you deleted it. That stops it being imported again
+        and lets you bring it back. The run stays in Apple Health. If you delete
+        a run in Apple Health instead, the copy in TrendSetter stays until you
+        delete it there too.
+      </li>
+      <li>
+        <strong>Delete all your data</strong> by deleting the app (Delete App, not
+        Offload App). That deletes its local database and everything in it.
+        Copies in your device backups stay until those backups are replaced or
+        deleted, and pictures you saved or shared stay where you put them.
+        Because the app only ever reads from Health, deleting TrendSetter does
+        not affect the workouts stored in Apple Health itself.
       </li>
     </ul>
 
     <h2>Children</h2>
     <p>
       TrendSetter is not directed at children under 13 and does not knowingly
-      collect information from them. Since the app collects nothing and sends
-      nothing off the device, there is no such information for us to hold or
-      delete.
+      collect information from them. The app does not send us anything by
+      itself. If a child has emailed us, write to the address below and we will
+      delete the email.
     </p>
 
     <h2>Changes to this policy</h2>
