@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>TrendSetter — Privacy Policy</title>
-  <meta name="description" content="Privacy policy for the TrendSetter iOS app. Health data is read only, kept on your iPhone, never sent to us, never sold, and never used for advertising." />
+  <meta name="description" content="Privacy policy for the TrendSetter iOS app. Health data is read only, kept on your iPhone, never sent to us by the app, never sold, and never used for advertising." />
   <style>
     :root {
       color-scheme: light dark;
@@ -94,8 +94,9 @@
       <h2>The short version</h2>
       <ul>
         <li>TrendSetter reads your runs from Apple Health, with details such as heart rate and routes. It never writes to Health.</li>
-        <li>Your runs and health data are kept on your iPhone and are never sent to us. There is no TrendSetter account, server, or login.</li>
-        <li>They can leave your iPhone in your own device backups, or when you choose to share something. To draw the map of a run, the app asks Apple for a map of that area.</li>
+        <li>Your runs and health data are kept on your iPhone. The app never sends them to us. We see some only if you put it in a feedback email yourself. There is no TrendSetter account, server, or login.</li>
+        <li>The app tells your iPhone to leave its copy of your runs, and your heart rate, out of backups. Your goals, settings, and choices about runs can be in them, along with a short note of each run you deleted.</li>
+        <li>The app sends your health data nowhere unless you choose to share it. To draw the map of a run, the app asks Apple for a map of that area.</li>
         <li>No third-party analytics, crash reporting, tracking, or advertising.</li>
         <li>We never sell any information about you, and never use your health data for advertising or data mining.</li>
       </ul>
@@ -145,15 +146,34 @@
     </p>
     <p>
       Your goals, your changes to a run's category, your answers about races, and
-      your settings are also kept on your iPhone. The app keeps a small backup
-      file of its own there too, in case its database is damaged. It holds your
-      goals, category changes, race answers, pace and heart rate limits, and the
-      list of runs you deleted.
+      your settings are also kept on your iPhone. The app also keeps
+      two small copies there of your goals, category changes, race answers, pace
+      and heart rate zone settings, and the list of runs you deleted. They are
+      there in case its database is damaged, or you restore a backup to a new
+      iPhone. One of them
+      also holds your maximum heart rate and your heart rate zones from Apple
+      Health.
     </p>
     <p>
-      If you back up your iPhone, to iCloud or to a computer, the backup may
-      include TrendSetter's data along with your other apps. iCloud backups are
-      handled by Apple under
+      If you back up your iPhone, to iCloud or to a computer, TrendSetter
+      tells iOS to leave out its database and the copy with your maximum heart
+      rate. Those hold the app's copy of your runs, heart rate, and times, so
+      they are not meant to be in the backup. Apple
+      Health is separate: Apple may keep your Health data in iCloud or in an
+      encrypted computer backup, depending on your settings. From TrendSetter,
+      these can be in the backup:
+    </p>
+    <ul>
+      <li>your goals, including whether and when you reached them, and your settings, including the paces and zone percentages used to sort runs</li>
+      <li>which category you chose for a run, and whether you said it was a race, with the run's ID</li>
+      <li>the list of runs you deleted: each one's ID, sport, start time, what recorded it, and when you deleted it</li>
+      <li>short notes the app keeps for itself, such as when it last checked for new runs and which runs set a personal record it has yet to show you</li>
+    </ul>
+    <p>
+      If you restore that backup to a new iPhone, the app gets these back. If you
+      had set your own maximum heart rate, you need to set it again. The app then
+      reads your runs from Apple Health again, if you allow it and your Health
+      data is on that iPhone. iCloud backups are handled by Apple under
       <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>,
       and you control them in your iPhone's settings. TrendSetter does not have
       its own iCloud sync.
@@ -238,9 +258,10 @@
       </li>
       <li>
         <strong>Delete all your data</strong> by deleting the app (Delete App, not
-        Offload App). That deletes its local database and everything in it.
-        Copies in your device backups stay until those backups are replaced or
-        deleted, and pictures you saved or shared stay where you put them.
+        Offload App). That deletes everything TrendSetter keeps on your
+        iPhone. Anything from TrendSetter in your iPhone's
+        backups stays until those backups are replaced or deleted.
+        Pictures you saved or shared stay where you put them.
         Because the app only ever reads from Health, deleting TrendSetter does
         not affect the workouts stored in Apple Health itself.
       </li>
